@@ -1,5 +1,7 @@
 # AuditLens | IT general controls for user access
 
+[![Live Demo](https://img.shields.io/badge/Live_Demo-Streamlit-FF4B4B?style=for-the-badge&logo=streamlit&logoColor=white)](https://auditlens-itgc.streamlit.app/)
+
 AuditLens is a Python and Streamlit portfolio project that checks whether application access is consistent with employment records, approvals and a simulated access policy. It uses synthetic data for a fictional financial services company. No credentials or external data are required.
 
 ## Review results
